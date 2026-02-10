@@ -1,0 +1,227 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background: rgb(3, 0, 31);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Layout principal */
+.App {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 3;
+  border-right: 1px solid rgb(100, 100, 100);
+  background-color: rgb(3, 0, 31);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem;
+}
+
+/* Partie haute */
+.upperSide {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2.5rem;
+  border-bottom:1px solid rgb(100, 100, 100) ;
+  height: 70%;
+}
+
+/* Top logo + marque */
+.upersidetop {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 2.5rem;
+
+}
+
+/* Logo + Texte */
+.Logo {
+  width: 20rem;
+  height: auto;
+}
+
+
+
+/* Bouton central */
+.midBtn {
+  padding: 0.8rem 1.6rem;
+  background-color: #7d7deb;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 25rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+  margin: 0 auto;
+
+}
+
+/* Questions */
+.upperSideButtom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.query {
+  background-color: transparent;
+  color: white;
+  border: 1px solid gray;
+  padding: 0.8rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 1.3rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.query:hover {
+  background-color: #2e2e60;
+}
+
+/* Main content */
+.main {
+  flex: 9;
+  padding: 2rem;
+  background-color: rgb(3, 0, 31);
+}
+
+.addbtn{
+    height: 2rem;
+    padding-right: 1rem;
+}
+.query{
+    display: flex;
+    align-items: center;
+    background: transparent;
+    color: rgb(222, 222, 222, 1);
+    padding: 1.5rem;
+    width: 25rem;
+    margin: 1rem auto;
+    border-radius: 0.5rem;
+    border: 1px solid rgb(98, 98, 98, 1);
+
+
+}
+.query img{
+    margin-right: 2rem;
+    object-fit: cover;
+    height: 1.75rem;
+}
+
+.lowerSide{
+    padding: 2rem;
+}
+.ListItems{
+    margin: 1rem;
+    display: flex;
+    align-items: center;
+    font-size: 1.3rem;
+}
+.listitemsimg{
+    margin: 1rem;
+    padding-right: 2rem;
+    object-fit: cover;
+    height: 4rem;
+}
+.ListItems:nth-child(1)>.listitemsimg{
+    margin-right: 0.5rem ;
+}
+.ListItems:nth-child(3)>.listitemsimg{
+    margin-right: 0.5rem ;
+}
+.main{
+    min-height: calc(100vh-14rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 6rem 10rem;
+    margin-bottom: 0;
+}
+.chats{
+    overflow: hidden;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+    width: 100%;
+    max-width: 70rem;
+    height: calc(100vh - 17rem);
+
+}
+.chat{
+    margin: 1rem;
+    padding: 2rem 3rem;
+    font-size:1.2rem ;
+    display: flex;
+    align-items: flex-start;
+    text-align: justify;
+
+}
+.chatimg{
+    object-fit: cover;
+    width: 7rem;
+    margin-right: 2rem;
+    border-radius: 0.5rem;
+}
+.bot{
+    background: rgb(28, 30, 58, 1);
+    width: fit-content;
+    border-radius: 0.5rem;
+}
+.chatFooter{
+    margin-top: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.inp{
+    padding: 1rem;
+    background: rgb(28, 30, 58, 1);
+    display: flex;
+    align-items: center;
+    border-radius: 0.5rem;
+    width: 68rem;
+}
+.inp>input {
+    width: calc(100% - 3rem);
+    outline: none;
+    padding: 1.25rem;
+    color: white;
+
+}
+.inp>input, .send {
+    background: transparent;
+    border: none;
+}
+.chatFooter>p{
+    margin: 2rem 0;
+}
+.sendimg{
+  object-fit: cover;
+    width: 5rem;
+    margin-right: 2rem;
+    border-radius: 0.5rem;
+}

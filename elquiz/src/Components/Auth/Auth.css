@@ -1,0 +1,63 @@
+/* src/pages/Auth.css */
+
+.auth-container {
+  width: 640px;
+  margin: 50px auto;
+  background: white;
+  color: #262626;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 10px;
+  padding: 40px 50px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.auth-container hr {
+  height: 2px;
+  border: none;
+  background: #707070;
+}
+
+.auth-container img.auth-logo {
+  width: 100px;
+  margin: 0 auto;
+}
+
+.auth-container h2 {
+  font-size: 27px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.auth-container input {
+  height: 60px;
+  padding-left: 15px;
+  font-size: 18px;
+  border: 1px solid #686868;
+  border-radius: 8px;
+  outline: none;
+}
+
+.auth-container button {
+  margin: auto;
+  width: 250px;
+  height: 65px;
+  background: #553f9a;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+
+.auth-container button:hover {
+  background: #432d87;
+}

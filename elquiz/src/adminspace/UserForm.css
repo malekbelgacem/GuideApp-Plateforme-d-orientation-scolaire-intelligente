@@ -1,0 +1,135 @@
+/* =======================
+   CONTAINER GLOBAL
+======================= */
+.user-form-container,
+.max-w-lg {
+  max-width: 640px;
+  margin: 50px auto;
+  background: rgba(40, 30, 60, 0.85); /* foncé transparent */
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px 50px;
+  box-shadow: 0 0 25px rgba(138, 98, 255, 0.4);
+  border: 1px solid rgba(180, 150, 255, 0.2);
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+/* =======================
+   TITRE
+======================= */
+.user-form-container h2,
+.max-w-lg h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 32px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =======================
+   LABELS
+======================= */
+.user-form-container label,
+.max-w-lg label {
+  display: block;
+  margin: 12px 0 8px;
+  font-weight: 500;
+  color: #d7c7ff;
+}
+
+/* =======================
+   INPUTS ET SELECTS
+======================= */
+.user-form-container input,
+.user-form-container select,
+.max-w-lg input,
+.max-w-lg select {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(138, 98, 255, 0.4);
+  background: rgba(42, 33, 64, 0.9);
+  color: #fff;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.user-form-container input:focus,
+.user-form-container select:focus,
+.max-w-lg input:focus,
+.max-w-lg select:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 8px rgba(180, 150, 255, 0.5);
+  background: rgba(58, 47, 88, 0.9);
+}
+
+/* =======================
+   BOUTONS PRINCIPAL
+======================= */
+.user-form-container button,
+.max-w-lg button {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+.user-form-container button[type="submit"],
+.max-w-lg button[type="submit"] {
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+}
+
+.user-form-container button[type="submit"]:hover,
+.max-w-lg button[type="submit"]:hover {
+  background: linear-gradient(135deg, #c084fc, #f472b6);
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(180, 150, 255, 0.3);
+}
+
+/* =======================
+   BOUTON RETOUR
+======================= */
+.user-form-container button[type="button"],
+.max-w-lg button[type="button"] {
+  background: rgba(100, 90, 130, 0.8);
+}
+
+.user-form-container button[type="button"]:hover,
+.max-w-lg button[type="button"]:hover {
+  background: rgba(120, 105, 160, 0.9);
+}
+
+/* =======================
+   MESSAGES SUCCESS / ERROR
+======================= */
+.user-form-container .mb-6,
+.max-w-lg .mb-6 {
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.user-form-container .mb-6.bg-green-900\/50,
+.max-w-lg .mb-6.bg-green-900\/50 {
+  background: rgba(20, 60, 20, 0.6);
+  border: 1px solid rgba(20, 180, 80, 0.5);
+  color: #c4f7c4;
+}
+
+.user-form-container .mb-6.bg-red-900\/50,
+.max-w-lg .mb-6.bg-red-900\/50 {
+  background: rgba(60, 20, 20, 0.6);
+  border: 1px solid rgba(255, 50, 50, 0.5);
+  color: #ffb3b3;
+}
